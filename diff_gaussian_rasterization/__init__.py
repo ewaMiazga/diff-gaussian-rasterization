@@ -197,7 +197,8 @@ class GaussianRasterizer(nn.Module):
         if shs is None:
             shs = torch.Tensor([])
         if colors_precomp is None:
-            colors_precomp = torch.Tensor([])
+            #colors_precomp = torch.Tensor([])
+            colors_precomp = torch.empty((0, 3), device='cuda')
 
         if scales is None:
             scales = torch.Tensor([])
